@@ -1,0 +1,6 @@
+{
+  "name": "Ciel de Bronze",
+  "description": "Jeu de vol arcade 3D dans un archipel céleste : pilotez un planeur horloger à travers anneaux dorés, courants thermiques et pylônes éoliens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
